@@ -7,12 +7,9 @@
 
 ## 1. Identificação da equipe
 
-- **Equipe:** [PREENCHER NOME DA EQUIPE]
+- **Equipe:** [PREENCHER NOME DO INTEGRANTE]
 - **Integrantes e RMs:**
-  - [NOME COMPLETO] — RM [NÚMERO]
-  - [NOME COMPLETO] — RM [NÚMERO]
-  - [NOME COMPLETO] — RM [NÚMERO]
-  - [ADICIONAR OU REMOVER LINHAS CONFORME A EQUIPE]
+  - [Evellyn Soares Silva] — RM [576111]
 
 ---
 
