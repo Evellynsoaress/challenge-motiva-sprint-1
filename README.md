@@ -582,3 +582,5 @@ Conclui-se que o CMA poderá contribuir para uma gestão mais organizada, preven
 Os registros, índices, pesos, limites de classificação e cenários numéricos deste documento são simulados e foram definidos para fins acadêmicos. Eles representam uma proposta inicial de funcionamento do CMA e não devem ser interpretados como parâmetros oficiais, dados reais ou procedimentos operacionais da Motiva.
 
 A aplicação em ambiente real dependerá da disponibilidade e qualidade dos dados, da validação dos critérios com especialistas, dos requisitos de segurança e dos procedimentos operacionais da concessionária.
+
+
